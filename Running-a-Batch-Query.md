@@ -1,6 +1,6 @@
 This page will tell you how to run and interpret the output of a batch query
 
-# Running a batch query
+#Running a batch query
 
 Batch is an option of the Water Rights Boundary category 
 It is selected when you want to run the ET tool for a multi-part water right 
@@ -9,7 +9,7 @@ It is selected when you want to run the ET tool for a multi-part water right
 
 _Let’s walk through an example of running a Batch Process for CircleN, CircleSE, CircleSW, and Rectangle:_
 
-## First let's locate the geojson files.
+##First let's locate the geojson files.
 
 _The geojson files are in **geojson_sample_files** located in the **Water-Rights-Visualizer** repository folder_
 
@@ -23,9 +23,9 @@ _You should now see the four sample geojson files: **CircleN**, **CircleSE**, **
 
 ![Batch-03](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/466bbb6b-f0df-487a-8826-687b1653419b)
 
-_Now that we know where the batch files are, let's run through a batch query_
+##Now that we know where the batch files are, let's run through a batch query##
 
-## To start a batch query click **Batch**
+###To start a batch query click **Batch**
 
 ![Batch-04b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d1907052-c8ef-4477-aad4-9fb55866dc89)
 
@@ -41,7 +41,23 @@ Click **Select Folder**
 
 _The batch has been added to the query_
 
-![Batch-07](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/5a27ea2a-7fd2-46c6-a058-ec14f8f83c9d)_text_
+![Batch-07](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/5a27ea2a-7fd2-46c6-a058-ec14f8f83c9d)
 
+###Add the landsat directory
 
+To add the landsat directory, click **Search** next to the **Landsat Directory** search bar
+
+![Batch-08](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/e46b386d-bd05-4e7f-aaae-d4daa12418d6)
+
+_the landsat directory is located in the Shared NMOSE Drive_
+
+click on **This PC** to navigate to your drives
+
+Double-click on the drive named after your email with access to the **NMOSE Drive**
+
+![Batch-09](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/c0912137-7638-4643-b64f-24550d93484a)
+
+Double-click **Shared Drives**
+
+![Batch-10](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/c710499e-c829-4579-9b78-3dafe275be6e)
 
