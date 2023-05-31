@@ -14,7 +14,7 @@ First let's locate the geojson files.
 The geojson files are in geojson_sample_files located in Water-Rights-Visualizer repository
 Open your file browser and navigate to your cloned Water-Rights-Visualizer repository
 
-![Batch-02](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/59f6045f-e417-4994-8c63-f7de6ad4078b)
+![Batch-02b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/59f6045f-e417-4994-8c63-f7de6ad4078b)
 
 Double click **geojson_sample_files**
 
