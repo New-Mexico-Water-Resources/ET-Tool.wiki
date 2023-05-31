@@ -1,6 +1,6 @@
 This page will tell you how to run and interpret the output of a batch query
 
-## Running a batch query
+# Running a batch query
 
 Batch is an option of the Water Rights Boundary category 
 It is selected when you want to run the ET tool for a multi-part water right 
@@ -9,7 +9,7 @@ It is selected when you want to run the ET tool for a multi-part water right
 
 _Let’s walk through an example of running a Batch Process for CircleN, CircleSE, CircleSW, and Rectangle:_
 
-### First let's locate the geojson files.
+## First let's locate the geojson files.
 
 _The geojson files are in **geojson_sample_files** located in the **Water-Rights-Visualizer** repository folder_
 
@@ -25,7 +25,7 @@ _You should now see the four sample geojson files: **CircleN**, **CircleSE**, **
 
 _Now that we know where the batch files are, let's run through a batch query_
 
-### To start a batch query click **Batch**
+## To start a batch query click **Batch**
 
 ![Batch-04b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d1907052-c8ef-4477-aad4-9fb55866dc89)
 
@@ -38,3 +38,9 @@ Click **geojson_sample_files**
 Click **Select Folder**
 
 ![Batch-06b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/52840430-1e70-4de8-8587-bd1016babfe9)
+
+_The batch has been added to the query_
+![Batch-07](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/5a27ea2a-7fd2-46c6-a058-ec14f8f83c9d)
+
+
+
