@@ -40,7 +40,8 @@ Click **Select Folder**
 ![Batch-06b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/52840430-1e70-4de8-8587-bd1016babfe9)
 
 _The batch has been added to the query_
-![Batch-07](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/5a27ea2a-7fd2-46c6-a058-ec14f8f83c9d)
+
+![Batch-07](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/5a27ea2a-7fd2-46c6-a058-ec14f8f83c9d)_text_
 
 
 
