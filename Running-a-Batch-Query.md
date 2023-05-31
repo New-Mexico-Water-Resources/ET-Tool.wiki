@@ -9,12 +9,15 @@ It is selected when you want to run the ET tool for a multi-part water right
 
 Let’s walk through an example of running a Batch Process for CircleN, CircleSE, CircleSW, and Rectangle:
 
-First let's locate the geojson files.
+### First let's locate the geojson files.
 
 The geojson files are in geojson_sample_files located in Water-Rights-Visualizer repository
+
 Open your file browser and navigate to your cloned Water-Rights-Visualizer repository
+
+Double click **geojson_sample_files**
 
 ![Batch-02b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/c65492c1-291b-4857-bf7e-eaea8eb07dce)
 
-Double click **geojson_sample_files**
+
 
