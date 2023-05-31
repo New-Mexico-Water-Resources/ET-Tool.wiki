@@ -61,3 +61,26 @@ Double-click **Shared Drives**
 
 ![Batch-10](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/c710499e-c829-4579-9b78-3dafe275be6e)
 
+Double-click **NMOSE Water Rights**
+
+![Batch-11](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/b8a67eb9-849a-4736-872b-3867a72b289d)
+
+Click **Landsat**
+
+![Batch-12](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/aaf4a647-abe7-4431-ad62-f7d113f29339)
+
+Click **Select Folder**
+
+![Batch-13](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/21ab7620-634a-46f0-a5da-1c0a5a490e4c)
+
+_The Landsat directory has been added to the query_
+
+![Batch-14](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/33fd5e62-a3b0-4433-96aa-cf4eceea363b)
+
+### Add the output directory
+
+
+
+
+
+
