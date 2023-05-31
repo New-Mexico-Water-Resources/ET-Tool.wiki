@@ -30,6 +30,7 @@ _Now that we know where the batch files are, let's run through a batch query_
 ![Batch-04b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d1907052-c8ef-4477-aad4-9fb55866dc89)
 
 Navigate to your **Water-Rights-Visualizer** repository folder
+
 Click **geojson_sample_files**
 
 ![Batch-05b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/9f0ac695-7437-49a4-96dc-74e19dbf9530)
