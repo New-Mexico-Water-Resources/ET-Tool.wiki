@@ -9,4 +9,10 @@ It is selected when you want to run the ET tool for a multi-part water right
 
 Let’s walk through an example of running a Batch Process for CircleN, CircleSE, CircleSW, and Rectangle:
 
+First let's locate the geojson files.
+
+The geosjon files are in geojson_sample_files located in Water-Rights-Visualizer github directory
+
+
+
 
