@@ -27,7 +27,7 @@ _You should now see the four sample geojson files: **CircleN**, **CircleSE**, **
 
 _To start a batch query click **Batch**_
 
-![Batch-04](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/e850f61e-79de-449d-9414-2e1006de7934)
+![Batch-04b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d1907052-c8ef-4477-aad4-9fb55866dc89)
 
 Navigate to your **Water-Rights-Visualizer** repository folder
 Click **geojson_sample_files**
