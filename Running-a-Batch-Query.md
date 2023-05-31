@@ -19,5 +19,6 @@ Double click **geojson_sample_files**
 
 ![Batch-02b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/c65492c1-291b-4857-bf7e-eaea8eb07dce)
 
+_You should now see the four sample geojson files: **CircleN**, **CircleSE**, **CircleSW**, and **Rectangle**_
 
-
+![Batch-03](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/466bbb6b-f0df-487a-8826-687b1653419b)
