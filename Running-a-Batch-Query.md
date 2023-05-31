@@ -23,7 +23,7 @@ _You should now see the four sample geojson files: **CircleN**, **CircleSE**, **
 
 ![Batch-03](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/466bbb6b-f0df-487a-8826-687b1653419b)
 
-## Now that we know where the batch files are, let's run through a batch query##
+## Now that we know where the batch files are, let's run through a batch query
 
 ### To start a batch query click **Batch**
 
