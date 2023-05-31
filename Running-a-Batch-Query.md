@@ -22,3 +22,12 @@ Double click **geojson_sample_files**
 _You should now see the four sample geojson files: **CircleN**, **CircleSE**, **CircleSW**, and **Rectangle**_
 
 ![Batch-03](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/466bbb6b-f0df-487a-8826-687b1653419b)
+
+### Now that we where the batch files are, let's run through a batch query
+
+_To start a batch query click **Batch**_
+![Batch-04](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/e850f61e-79de-449d-9414-2e1006de7934)
+
+
+
+
