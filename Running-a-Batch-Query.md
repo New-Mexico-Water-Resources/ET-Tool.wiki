@@ -83,7 +83,7 @@ To add the output directory, click **Search** next to the **Output Directory** s
 
 ![Batch-15b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/47939a7d-5b62-4d24-87e2-adfd119ede99)
 
-_Navigate to the **Output** folder we create on the desktop_
+_Now to navigate to the **Output** folder we created on the desktop_
 
 Click **Desktop**
 
@@ -99,17 +99,19 @@ Click **Select Folder**
 
 ![Batch-18b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/396bf8af-eb2e-43fe-9dda-6cd8b0865c7d)
 
-_All the files are added to the batch query_
+_All the files have been added to the batch query_
 
 ![Batch-19](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/3ebe8acb-a793-422f-921f-06fb96d9c0d7)
 
-## Add a date range to the query
+### Add a date range to the query
 
 Double click the **Start** text box
 
 ![Batch-20](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/9237e573-c742-42bd-91d4-38ef777dcd18)
 
-Type a year into the text box, for example **2001**
+Type a year into the text box
+
+Let's enter **2001**
 
 ![Batch-21](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/ed92fa2e-a06a-4ccc-8e9a-5d2a3ed7825d)
 
@@ -117,13 +119,15 @@ Next double-click the **End** text box
 
 ![Batch-22](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/77218d33-7df4-4fbe-aa3f-2103d10f2ac7)
 
-Type in a year greater than the year entered for **Start** for example **2002**
+Type in a year greater than the year entered for **Start**
+
+Let's enter **2002**
 
 ![Batch-23](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/4a592bd8-d3ae-4ce8-abda-857e1433bf54)
 
 _Now that we've entered a date range for the query you can now start it_
 
-## Click **Submit** to run the query
+### Click **Submit** to run the query
 
 ![Batch-24](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/f2aa1a77-749f-4d64-878e-d153f5780ddb)
 
