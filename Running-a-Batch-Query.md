@@ -79,6 +79,10 @@ _The Landsat directory has been added to the query_
 
 ### Add the output directory
 
+To add the output directory, click **Search** next to the **Output Directory** search bar
+
+
+
 
 
 
