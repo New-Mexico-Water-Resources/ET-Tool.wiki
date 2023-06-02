@@ -15,8 +15,7 @@ _The geojson files are in **geojson_sample_files** located in the **Water-Rights
 
 Open your file browser and navigate to your cloned **Water-Rights-Visualizer** repository
 
-Double click **geojson_sample_files**
-| Double click **geojson_sample_files** | <img width="452" alt="Batch-02b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/c65492c1-291b-4857-bf7e-eaea8eb07dce"> |
+| Double click 'geojson_sample_files' | <img width="452" alt="Batch-02b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/c65492c1-291b-4857-bf7e-eaea8eb07dce"> |
 |-----:|---------------|
 
 _You should now see the four sample geojson files: **CircleN**, **CircleSE**, **CircleSW**, and **Rectangle**_
