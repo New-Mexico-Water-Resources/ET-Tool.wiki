@@ -24,21 +24,32 @@ Open your file browser and navigate to your cloned **Water-Rights-Visualizer** r
 
 </details>
 
+## Running a Batch Query
 
-<details>
-<summary>Running a Batch Query</summary>
-</details>
 _Now that we know where the batch files are, let's run through a batch query_
 
-To start a batch query click **Batch**
+<details>
+<summary>Adding the water rights boundary</summary>
 
-![Batch-04b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d1907052-c8ef-4477-aad4-9fb55866dc89)
+| To start a batch query click **Batch** | <img width="452" alt="Batch-04b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d1907052-c8ef-4477-aad4-9fb55866dc89"> |
+|-----:|---------------|
 
 Navigate to your **Water-Rights-Visualizer** repository folder
 
-Click **geojson_sample_files**
+| Click **geojson_sample_files** | <img width="452" alt="Batch-05b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/9f0ac695-7437-49a4-96dc-74e19dbf9530"> |
+|-----:|---------------|
 
-![Batch-05b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/9f0ac695-7437-49a4-96dc-74e19dbf9530)
+</details>
+
+|  | <img width="452" alt="" src=""> |
+|-----:|---------------|
+
+
+
+
+
+
+
 
 Click **Select Folder**
 
