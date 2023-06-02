@@ -11,12 +11,19 @@ _Let’s walk through an example of running a Batch Process for CircleN, CircleS
 
 ## First let's locate the geojson files.
 
-Open your file browser and navigate to your cloned **Water-Rights-Visualizer** repository, 
+<details>
+<summary>Locating Water Rights Boundaries</summary>
+
+Open your file browser and navigate to your cloned **Water-Rights-Visualizer** repository
+
 | Double click `geojson_sample_files` | <img width="452" alt="Batch-02b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/c65492c1-291b-4857-bf7e-eaea8eb07dce"> |
 |-----:|---------------|
 
 | _You should now see the four sample geojson files: **CircleN**, **CircleSE**, **CircleSW**, and **Rectangle**_ | <img width="452" alt="Batch-03" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/466bbb6b-f0df-487a-8826-687b1653419b"> |
 |-----:|---------------|
+
+<details>
+<summary>Running a Batch Query</summary>
 
 ## Now that we know where the batch files are, let's run through a batch query
 
