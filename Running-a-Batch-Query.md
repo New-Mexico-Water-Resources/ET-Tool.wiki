@@ -7,12 +7,12 @@ It is selected when you want to run the ET tool for a multi-part water right
 
 ![Batch-01](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/ad6c6629-2ae8-4928-8c6d-89f3882027f6)
 
-_Let’s walk through an example of running a Batch Process for CircleN, CircleSE, CircleSW, and Rectangle:_
+## Let’s walk through an example of running a Batch Process for CircleN, CircleSE, CircleSW, and Rectangle:
 
-## First let's locate the geojson files.
 
 <details>
 <summary>Locating Water Rights Boundaries</summary>
+## First let's locate the geojson files.
 
 Open your file browser and navigate to your cloned **Water-Rights-Visualizer** repository
 
@@ -22,12 +22,15 @@ Open your file browser and navigate to your cloned **Water-Rights-Visualizer** r
 | _You should now see the four sample geojson files: **CircleN**, **CircleSE**, **CircleSW**, and **Rectangle**_ | <img width="452" alt="Batch-03" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/466bbb6b-f0df-487a-8826-687b1653419b"> |
 |-----:|---------------|
 
+</details>
+
+
 <details>
 <summary>Running a Batch Query</summary>
+</details>
+_Now that we know where the batch files are, let's run through a batch query_
 
-## Now that we know where the batch files are, let's run through a batch query
-
-### To start a batch query click **Batch**
+To start a batch query click **Batch**
 
 ![Batch-04b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d1907052-c8ef-4477-aad4-9fb55866dc89)
 
