@@ -11,7 +11,7 @@ The ET Visualizer tool interface looks like this:
 <details>
 <summary>Adding a Water Rights Boundary</summary>
 
-#### Introduction sentence on water rights boundary 
+#### Adding a Water Rights Boundary will define the area the ET-Visualizer tool requests and produces data for.  This file must be in the geojson format.
 
 | Click `Single` | <img width="452" alt="Screen Shot 2023-05-30 at 4 01 15 PM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/d2f01c6f-62f5-4134-b87e-9a3738e7221e"> |
 |-----:|---------------|
@@ -20,15 +20,21 @@ The ET Visualizer tool interface looks like this:
 
 <img width="462" alt="Screen Shot 2023-05-30 at 4 07 28 PM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/7fefafaf-6b4c-47c6-b61c-94f9d315b601">
 
-In this window, we will navigate to the ETVIS folder to select our desired Water Right geojson file
+#### In this window, we will navigate to the ETVIS folder to select our desired Water Right geojson file
 
-`Example_geojson` is located in the `ETVIS` folder
+#### `Example_geojson` is located in the `ETVIS` folder
+
+<img width="421" alt="Screen Shot 2023-06-09 at 10 43 41 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/0aa03abc-f40c-4e7d-a94d-1ca13a740114">
 
 | Click `Desktop` | <img width="81" alt="Screen Shot 2023-05-30 at 4 07 51 PM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/362a6d92-3d55-4d91-aef9-9afe9b022d15"> |
 |-----:|---------------|
 
+<img width="422" alt="Screen Shot 2023-06-09 at 10 44 44 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/95156f80-d68f-40c2-a196-6579205b7b09">
+
 | Next, double-click on `ETVIS` | <img width="192" alt="Screen Shot 2023-06-01 at 9 58 55 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/d23594d2-9941-48c5-abb1-fa40768f3c46"> |
 |-----:|---------------|
+
+<img width="422" alt="Screen Shot 2023-06-09 at 10 45 14 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/bd6383d7-37fd-4873-ba4e-92a2cfa2254f">
 
 | Click `Example.geojson` | <img width="128" alt="Screen Shot 2023-06-01 at 10 08 59 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/56ad0a42-71bb-4600-ad3d-e100009872d2"> |
 |-----:|---------------|
@@ -67,8 +73,12 @@ In this window, we will navigate to the ETVIS folder to select our desired Water
 | Next, double-click `Shared Drives` | <img width="97" alt="Screen Shot 2023-06-01 at 3 18 37 PM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/e123ce7e-da0a-48d2-9d84-7d7339a8ef3a"> |
 |-----:|---------------|
 
+<img width="423" alt="Screen Shot 2023-06-09 at 10 48 10 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/5218f995-cc3a-4886-8363-1c482798e09c">
+
 | Double-click `NMOSE Water Rights` | <img width="110" alt="Screen Shot 2023-06-01 at 3 19 28 PM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/e22a258d-aedb-4c8d-ba17-54fdf6e514cd"> |
 |-----:|---------------|
+
+<img width="423" alt="Screen Shot 2023-06-09 at 10 48 34 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/63d4fec0-1202-48d3-ad94-c0a5ea0b7508">
 
 | Click on `Landsat` | <img width="74" alt="Screen Shot 2023-06-01 at 3 20 44 PM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/b5c65f57-66ef-472d-91ab-48b4e2248eca"> |
 |-----:|---------------|
@@ -78,13 +88,35 @@ In this window, we will navigate to the ETVIS folder to select our desired Water
 
 </details>
 
-
-
-
 <details>
 <summary>Adding an Output Directory</summary>
 
+#### The Output Directory is
+
+| Click `Search` | <img width="420" alt="Screen Shot 2023-06-09 at 10 59 35 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/c6b7c83e-2b88-4e10-bf57-50cea43b182f"> |
+|-----:|---------------|
+
+#### This will open a pop-up window:
+<img width="423" alt="Screen Shot 2023-06-09 at 11 00 29 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/16de4db3-bc54-4e4b-a3cc-daaf6a5f4d5c">
+
+| Click `Desktop` |  <img width="72" alt="Screen Shot 2023-06-09 at 11 00 56 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/451770d2-167d-466e-88a2-314f39bf3cc2"> |
+|-----:|---------------|
+
+<img width="422" alt="Screen Shot 2023-06-09 at 10 44 44 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/95156f80-d68f-40c2-a196-6579205b7b09">
+
+| Next, double-click on `ETVIS` | <img width="192" alt="Screen Shot 2023-06-01 at 9 58 55 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/d23594d2-9941-48c5-abb1-fa40768f3c46"> |
+|-----:|---------------|
+
+<img width="427" alt="Screen Shot 2023-06-09 at 11 02 05 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/60e9d185-6a88-4c4b-b8f2-9ffb10c7f872">
+
+| Click `Output` | <img width="68" alt="Screen Shot 2023-06-09 at 11 02 34 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/ac0e36c2-251a-4b01-a9db-0b218fab5592">  |
+|-----:|---------------|
+
+| Click `Select Folder` | <img width="79" alt="Screen Shot 2023-06-09 at 11 03 46 AM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/7e97cbaf-b119-4435-b063-618d8242e83c"> |
+|-----:|---------------|
+
 </details>
+
 
 
 
@@ -99,3 +131,6 @@ In this window, we will navigate to the ETVIS folder to select our desired Water
  <source media="(prefers-color-scheme: light)"https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/8b8a6398-1409-4034-b991-c82462585c82">
  <img alt="ET-Visualizer Tool" src=https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/8b8a6398-1409-4034-b991-c82462585c82
 </picture>
+
+
+
