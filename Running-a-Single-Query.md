@@ -117,7 +117,19 @@ The ET Visualizer tool interface looks like this:
 
 </details>
 
+<details>
+<summary>Adding Start and End Years</summary>
 
+#### The ET-Visualizer Tool offers data from 1989-Present
+
+| Delete the `Start` and `End` text | <img width="151" alt="Screen Shot 2023-06-13 at 2 33 04 PM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/1e301af2-8e53-4b80-9dc0-b693626b671c"> |
+|-----:|---------------|
+
+| Enter your desired years within the available range | <img width="151" alt="Screen Shot 2023-06-13 at 2 33 04 PM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/1e301af2-8e53-4b80-9dc0-b693626b671c"> |
+|-----:|---------------|
+
+
+</details>
 
 
 #### When all fields have been completed, the ET Visualizer interface will look like this: 
