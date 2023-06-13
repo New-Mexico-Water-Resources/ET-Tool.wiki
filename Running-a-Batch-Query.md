@@ -2,24 +2,25 @@ This page will tell you how to run and interpret the output of a batch query
 
 # Running a batch query
 
-
-| Batch is an option of the Water Rights Boundary category, It is selected when you want to run the ET tool for a multi-part water right | <img width="452" alt="Batch-01" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/ad6c6629-2ae8-4928-8c6d-89f3882027f6"> |
-|-----:|---------------|
+### Batch is an option of the Water Rights Boundary category, It is selected when you want to run the ET tool for a multi-part water right
+<img width="452" alt="Batch-01" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/ad6c6629-2ae8-4928-8c6d-89f3882027f6"> | 
+|---|
 
 ## Let’s walk through an example of running a Batch Process for CircleN, CircleSE, CircleSW, and Rectangle:
 
 
 <details>
 <summary>Locating Water Rights Boundaries</summary>
-## First let's locate the geojson files.
+
+### First let's locate the geojson files.
 
 Open your file browser and navigate to your cloned **Water-Rights-Visualizer** repository
 
-| Double click `geojson_sample_files` | <img width="452" alt="Batch-02b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/c65492c1-291b-4857-bf7e-eaea8eb07dce"> |
-|-----:|---------------|
+| <img width="452" alt="Batch-02b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/c65492c1-291b-4857-bf7e-eaea8eb07dce"> | Double click `geojson_sample_files` |
+|-----|---------------|
 
-| _You should now see the four sample geojson files: **CircleN**, **CircleSE**, **CircleSW**, and **Rectangle**_ | <img width="452" alt="Batch-03" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/466bbb6b-f0df-487a-8826-687b1653419b"> |
-|-----:|---------------|
+| <img width="452" alt="Batch-03" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/466bbb6b-f0df-487a-8826-687b1653419b"> | _You should now see the four sample geojson files: **CircleN**, **CircleSE**, **CircleSW**, and **Rectangle**_ |
+|-----|:---------------|
 
 </details>
 
@@ -30,35 +31,48 @@ _Now that we know where the batch files are, let's run through a batch query_
 <details>
 <summary>Adding the water rights boundary</summary>
 
-| To start a batch query click **Batch** | <img width="452" alt="Batch-04b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d1907052-c8ef-4477-aad4-9fb55866dc89"> |
-|-----:|---------------|
+| <img width="452" alt="Batch-04b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d1907052-c8ef-4477-aad4-9fb55866dc89"> | To start a batch query click **Batch** |
+|-----|:-----|
 
 Navigate to your **Water-Rights-Visualizer** repository folder
 
-| Click **geojson_sample_files** | <img width="452" alt="Batch-05b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/9f0ac695-7437-49a4-96dc-74e19dbf9530"> |
-|-----:|---------------|
+| <img width="452" alt="Batch-05b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/9f0ac695-7437-49a4-96dc-74e19dbf9530"> | Click **geojson_sample_files** |
+|-----:|:---------------|
 
 </details>
 
+<details>
+<summary>Image Justification</summary>
+
+| Click **Select Folder** | <img width="452" alt="Batch-06b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/52840430-1e70-4de8-8587-bd1016babfe9"> |
+|-----:|:---------------|
+
+| _The batch has been added to the query_ | <img width="452" alt="Batch-07" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/5a27ea2a-7fd2-46c6-a058-ec14f8f83c9d"> |
+|-----:|:---------------|
+
+| <img width="452" alt="Batch-06b" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/52840430-1e70-4de8-8587-bd1016babfe9"> | Click **Select Folder** |
+|-----:|:---------------|
+
+| <img width="452" alt="Batch-07" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/5a27ea2a-7fd2-46c6-a058-ec14f8f83c9d"> | _The batch has been added to the query_ |
+|-----:|:---------------|
+
+</details>
+
+
+
 |  | <img width="452" alt="" src=""> |
-|-----:|---------------|
+|-----:|:---------------|
+
+|  |  |  |
+|--|--|--|
 
 
 
 
 
 
-
-
-Click **Select Folder**
-
-![Batch-06b](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/52840430-1e70-4de8-8587-bd1016babfe9)
-
-_The batch has been added to the query_
-
-![Batch-07](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/5a27ea2a-7fd2-46c6-a058-ec14f8f83c9d)
-
-### Add the landsat directory
+<details>
+<summary>Add the landsat directory</summary>
 
 To add the landsat directory, click **Search** next to the **Landsat Directory** search bar
 
@@ -91,8 +105,10 @@ Click **Select Folder**
 _The Landsat directory has been added to the query_
 
 ![Batch-14](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/33fd5e62-a3b0-4433-96aa-cf4eceea363b)
+</details>
 
-### Add the output directory
+<details>
+<summary>Add the output directory</summary>
 
 To add the output directory, click **Search** next to the **Output Directory** search bar
 
@@ -117,8 +133,11 @@ Click **Select Folder**
 _All the files have been added to the batch query_
 
 ![Batch-19](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/3ebe8acb-a793-422f-921f-06fb96d9c0d7)
+</details>
 
-### Add a date range to the query
+
+<details>
+<summary>Add a date range to the query</summary>
 
 Double click the **Start** text box
 
@@ -141,6 +160,8 @@ Let's enter **2002**
 ![Batch-23](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/4a592bd8-d3ae-4ce8-abda-857e1433bf54)
 
 _Now that we've entered a date range for the query you can now start it_
+</details>
+
 
 ### Click **Submit** to run the query
 
