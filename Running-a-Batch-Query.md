@@ -67,20 +67,14 @@ Navigate to your **Water-Rights-Visualizer** repository folder
 |  | <img width="452" alt="" src=""> |
 |-----:|:---------------|
 
-|  |  |  |
-|--|--|--|
-
-
-
-
-
 
 <details>
 <summary>Add the landsat directory</summary>
 
-To add the landsat directory, click **Search** next to the **Landsat Directory** search bar
+1. To add the landsat directory, click **Search** next to the **Landsat Directory** search bar
 
-![Batch-08](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/e46b386d-bd05-4e7f-aaae-d4daa12418d6)
+| <img width="452" alt="Batch-08" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/e46b386d-bd05-4e7f-aaae-d4daa12418d6"> |
+|---|
 
 _the landsat directory is located in the Shared NMOSE Drive_
 
