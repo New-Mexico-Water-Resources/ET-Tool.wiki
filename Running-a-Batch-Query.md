@@ -16,7 +16,7 @@ We will run a Batch Process for CircleN, CircleSE, CircleSW, and Rectangle:
 <details>
 <summary>Locating Water Rights Boundaries</summary>
 
-### First let's locate the geojson files.
+First let's locate the geojson files.
 
 Open your file browser and navigate to your cloned **Water-Rights-Visualizer** repository
 
