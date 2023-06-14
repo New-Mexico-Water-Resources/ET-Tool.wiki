@@ -115,3 +115,10 @@ _Now that we've entered a date range for the query you can now sumbit the query_
 
 
 
+
+
+
+https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/ad382e73-24c7-4192-b61e-3685cb1a53f9
+
+
+
