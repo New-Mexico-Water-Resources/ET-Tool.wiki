@@ -13,8 +13,9 @@ Batch is an option of the Water Rights Boundary category, It is selected when yo
 We will run a Batch Process for `CircleN`, `CircleSE`, `CircleSW`, and `Rectangle`:
 
 
-<details>
-<summary>Locating Water Rights Boundaries</summary>
+Locating Water Rights Boundaries
+
+***
 
 _This example uses files located in the Water Rights Vizualizer Repository._
 
@@ -29,6 +30,8 @@ _You should now see the four sample geojson files: `CircleN`, `CircleSE`, `Circl
 </details>
 
 ## Running a Batch Query
+
+***
 
 _Now that we know where the batch files are, let's run through a batch query_
 
