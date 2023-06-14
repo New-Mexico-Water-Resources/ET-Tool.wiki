@@ -8,12 +8,12 @@ Batch is an option of the Water Rights Boundary category, It is selected when yo
 
 <img width="452" alt="Batch-01" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/ad6c6629-2ae8-4928-8c6d-89f3882027f6">
 
-## Let’s walk through an example
+# Let’s walk through an example
 
 We will run a Batch Process for `CircleN`, `CircleSE`, `CircleSW`, and `Rectangle`:
 
 
-Locating Water Rights Boundaries
+### Locating Water Rights Boundaries
 
 ***
 
