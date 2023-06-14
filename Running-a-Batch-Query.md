@@ -14,7 +14,25 @@ _This is an example of a potential multi-part water right._
 
 This example water right is made up of four files: `CircleN`, `CircleSE`, `CircleSW`, and `Rectangle`, located in the Water Rights Vizualizer Repository.
 
-_First let's locate the geojson files._
+_First let's download these geojson files to our computer se we will be able to add them to the ET Visualizer query_
+
+1. Navigate to the `<> code` tab of the repository.
+
+2. Click the blue `<> code` button next to the `About section`
+
+3. In the drop-down menu click `download ZIP` to download the repository to your computer.
+
+4. If the download progress appears in the bottom left of the tab, right-click the folder and click `show in folder`. Otherwise open your file browser and navigate to your downloads folder.
+
+5. Next, as this is a ZIP file, we need to unzip it to access the files within. Right-click the ZIP folder and click `Extract All...`
+
+6. An `Extract Compressed (Zipped) folders menu will pop up. Clicking `extract` wile extract it to downloads, however it's good practice to put these files on the desktop. Click `Browse...`.
+
+7. A file browser should pop up. Click `Desktop` then click `Select Folder`. Now click `Extract`.
+
+8. `Water-Rights-Visualizer-main` should now appear on your Desktop.
+
+
 
 1. Open your file browser and navigate to your cloned **Water-Rights-Visualizer** repository.
 
