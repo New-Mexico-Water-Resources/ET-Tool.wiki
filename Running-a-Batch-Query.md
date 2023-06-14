@@ -12,7 +12,7 @@ _This is an example of a potential multi-part water right._
 
 ***
 
-# Let’s walk through running a batch procces for this example water right
+## Let’s walk through running a batch procces for this example water right
 
 ***
 
@@ -44,13 +44,13 @@ _You should now see the four sample geojson files: `CircleN`, `CircleSE`, `Circl
 
 ***
 
-## Running a Batch Query
+### Running a Batch Query
 
 ***
 
 _Now that we know where the batch files are, let's run through a batch query_
 
-### Adding the water rights boundary
+#### Adding the water rights boundary
 
 1. To start a batch query click `Batch`
 
@@ -62,7 +62,7 @@ _Now that we know where the batch files are, let's run through a batch query_
 
 _The batch has been added to the query_
 
-### Add the landsat directory
+#### Add the landsat directory
 
 _the landsat directory is located in the Shared NMOSE Drive_
 
@@ -82,7 +82,7 @@ _the landsat directory is located in the Shared NMOSE Drive_
 
 _The Landsat directory has been added to the query_
 
-### Add the output directory
+#### Add the output directory
 
 1. To add the output directory, click `Search` next to the `Output Directory` search bar
 
@@ -98,7 +98,7 @@ _The Landsat directory has been added to the query_
 
 _All the files have been added to the batch query_
 
-### Add a date range to the query
+#### Add a date range to the query
 
 1. Double click the `Start` text box
 
@@ -110,7 +110,7 @@ _All the files have been added to the batch query_
 
 _Now that we've entered a date range for the query you can now sumbit the query_
 
-### Click `Submit` to run the query
+#### Click `Submit` to run the query
 
 
 
