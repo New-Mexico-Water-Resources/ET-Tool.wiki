@@ -48,7 +48,7 @@ _You should now see the four sample geojson files: `CircleN`, `CircleSE`, `Circl
 
 ***
 
-_Now that we know where the batch files are, let's run through a batch query_
+_Now that have our batch files set up, let's run through a batch query_
 
 #### Adding the water rights boundary
 
@@ -61,6 +61,10 @@ _Now that we know where the batch files are, let's run through a batch query_
 4. Click `Select Folder`
 
 _The batch has been added to the query_
+
+Video covering the 4 steps outlined above:
+
+https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/19ccd310-be6e-4686-a556-629dd2d8f4e7
 
 #### Add the landsat directory
 
@@ -82,6 +86,10 @@ _the landsat directory is located in the Shared NMOSE Drive_
 
 _The Landsat directory has been added to the query_
 
+Video covering the 7 steps outlined above:
+
+https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/e3ffd86d-3bb6-40fb-88f2-8cd0f7d03724
+
 #### Add the output directory
 
 1. To add the output directory, click `Search` next to the `Output Directory` search bar
@@ -98,6 +106,10 @@ _The Landsat directory has been added to the query_
 
 _All the files have been added to the batch query_
 
+Video covering the 6 steps outlined above:
+
+https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/366e70ab-6ac2-4377-992f-31013c4c1be7
+
 #### Add a date range to the query
 
 1. Double click the `Start` text box
@@ -110,15 +122,8 @@ _All the files have been added to the batch query_
 
 _Now that we've entered a date range for the query you can now sumbit the query_
 
+Video covering the 6 steps outlined above:
+
+https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d37efe53-cc4e-4ae2-8fdc-3e8e8b5c4aec
+
 #### Click `Submit` to run the query
-
-
-
-
-
-
-
-https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/ad382e73-24c7-4192-b61e-3685cb1a53f9
-
-
-
