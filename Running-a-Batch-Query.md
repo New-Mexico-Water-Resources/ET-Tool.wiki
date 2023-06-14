@@ -2,22 +2,17 @@ This page will tell you how to run and interpret the output of a batch query
 
 # Running a batch query
 
-### Why use batch?
+## Why use batch?
 
-Batch is an option of the Water Rights Boundary category, It is selected when you want to run the ET tool for a multi-part water right
+Many water rights contain multiple polygons. Batch is an option of the Water Rights Boundary category. Select batch when you want to run the ET tool to handle a multi-part water right. The batch process takes in a folder containing two or more GeoJSON files only.
+
+_This is an example of a potential multi-part water right._
 
 <img width="452" alt="Batch-01" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/ad6c6629-2ae8-4928-8c6d-89f3882027f6">
 
-# Let’s walk through an example
+# Let’s walk through running a batch procces for this example water right
 
-We will run a Batch Process for `CircleN`, `CircleSE`, `CircleSW`, and `Rectangle`:
-
-
-### Locating Water Rights Boundaries
-
-***
-
-_This example uses files located in the Water Rights Vizualizer Repository._
+This example water right is made up of four files: `CircleN`, `CircleSE`, `CircleSW`, and `Rectangle`, located in the Water Rights Vizualizer Repository.
 
 _First let's locate the geojson files._
 
