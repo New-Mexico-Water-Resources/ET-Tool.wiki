@@ -10,15 +10,19 @@ _This is an example of a potential multi-part water right._
 
 <img width="452" alt="Batch-01" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/ad6c6629-2ae8-4928-8c6d-89f3882027f6">
 
+***
+
 # Let’s walk through running a batch procces for this example water right
+
+***
 
 This example water right is made up of four files: `CircleN`, `CircleSE`, `CircleSW`, and `Rectangle`, located in the Water Rights Vizualizer Repository.
 
-_First let's download these geojson files to our computer se we will be able to add them to the ET Visualizer query_
+_First let's download these geojson files to our computer so we will be able to add them to the ET Visualizer query_
 
 1. Navigate to the `<> code` tab of the repository.
 
-2. Click the blue `<> code` button next to the `About section`
+2. Click the blue `<> code` button next to the `About` section
 
 3. In the drop-down menu click `download ZIP` to download the repository to your computer.
 
@@ -26,21 +30,19 @@ _First let's download these geojson files to our computer se we will be able to 
 
 5. Next, as this is a ZIP file, we need to unzip it to access the files within. Right-click the ZIP folder and click `Extract All...`
 
-6. An `Extract Compressed (Zipped) folders menu will pop up. Clicking `extract` wile extract it to downloads, however it's good practice to put these files on the desktop. Click `Browse...`.
+6. An `Extract Compressed (Zipped) folders` menu will pop up. Clicking `extract` wile extract it to downloads, however it's good practice to put these files on the desktop. Click `Browse...`.
 
 7. A file browser should pop up. Click `Desktop` then click `Select Folder`. Now click `Extract`.
 
 8. `Water-Rights-Visualizer-main` should now appear on your Desktop.
 
+9. Double-click `Water-Rights-Visualizer-main`
 
-
-1. Open your file browser and navigate to your cloned **Water-Rights-Visualizer** repository.
-
-2. Double click `geojson_sample_files`
+2. Double-click `geojson_sample_files`
 
 _You should now see the four sample geojson files: `CircleN`, `CircleSE`, `CircleSW`, and `Rectangle`_
 
-</details>
+***
 
 ## Running a Batch Query
 
@@ -48,8 +50,7 @@ _You should now see the four sample geojson files: `CircleN`, `CircleSE`, `Circl
 
 _Now that we know where the batch files are, let's run through a batch query_
 
-<details>
-<summary>Adding the water rights boundary</summary>
+### Adding the water rights boundary
 
 1. To start a batch query click `Batch`
 
@@ -61,10 +62,7 @@ _Now that we know where the batch files are, let's run through a batch query_
 
 _The batch has been added to the query_
 
-</details>
-
-<details>
-<summary>Add the landsat directory</summary>
+### Add the landsat directory
 
 _the landsat directory is located in the Shared NMOSE Drive_
 
@@ -84,10 +82,7 @@ _the landsat directory is located in the Shared NMOSE Drive_
 
 _The Landsat directory has been added to the query_
 
-</details>
-
-<details>
-<summary>Add the output directory</summary>
+### Add the output directory
 
 1. To add the output directory, click `Search` next to the `Output Directory` search bar
 
@@ -103,10 +98,7 @@ _The Landsat directory has been added to the query_
 
 _All the files have been added to the batch query_
 
-</details>
-
-<details>
-<summary>Add a date range to the query</summary>
+### Add a date range to the query
 
 1. Double click the `Start` text box
 
@@ -117,7 +109,6 @@ _All the files have been added to the batch query_
 4. Type in a year greater than the year entered for `Start`. Let's enter "2002"
 
 _Now that we've entered a date range for the query you can now sumbit the query_
-</details>
 
 ### Click `Submit` to run the query
 
