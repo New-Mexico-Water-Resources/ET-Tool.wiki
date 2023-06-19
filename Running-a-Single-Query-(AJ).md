@@ -104,7 +104,7 @@ _the landsat directory is located in the Shared NMOSE Drive_
 
 1. To add the landsat directory, click `Search` next to the `Landsat Directory` search bar
 
-2. click on `This PC` to navigate to your drives
+2. Click on `This PC` to navigate to your drives
 
 3. Double-click on the drive named after your email with access to the `NMOSE Drive`
 
