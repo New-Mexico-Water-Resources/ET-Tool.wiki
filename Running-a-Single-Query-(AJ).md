@@ -35,8 +35,8 @@ There are five sections of the ET Visualizer.
 4. `Start` `End`
 > This is where we define the years we want to gather data from our region of interest
 
-5. `Submit` `Clear Board`
-> Click `Submit` when all other items have been added to run the query. Click `Clear Board` to clear all items from the query.
+5. `Submit`
+> Click `Submit` when all other items have been added to run the query.
 
 ***
 
@@ -81,10 +81,10 @@ _Now that have a file set up, let's run through a single query_
 
 1. To start a single query click `Single`
 
-2. Navigate to your `Water-Rights-Visualizer-main` repository folder.
-> Click `Desktop`
+2. Navigate to your `Water-Rights-Visualizer-main` repository folder:
+> * Click `Desktop`
 
-> Double-Click `Water-Rights-Visualizer-main`
+> * Double-Click `Water-Rights-Visualizer-main`
 
 3. Double-Click `geojson_sample_files`
 
