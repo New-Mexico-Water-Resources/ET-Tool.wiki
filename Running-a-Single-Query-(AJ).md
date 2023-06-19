@@ -92,7 +92,7 @@ _Now that have a file set up, let's run through a single query_
 
 5. Click `Open`
 
-_The batch has been added to the query_
+_The file has been added to the query_
 
 Video covering the 5 steps outlined above:
 
