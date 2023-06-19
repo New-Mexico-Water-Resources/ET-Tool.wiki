@@ -32,6 +32,7 @@ There are five items we need to add to our query in order to sumbit.
 
 <details>
 <summary> HH </summary>
+
 ## Completing a Single Process
 
 <details>
@@ -161,4 +162,4 @@ There are five items we need to add to our query in order to sumbit.
 #### When all fields have been completed, the ET Visualizer interface will look like this: 
 
 <img width="485" alt="Screen Shot 2023-05-30 at 3 15 49 PM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/32b482ac-2dd6-4943-bcc8-32110c117b25">
-<details>
+</details>
