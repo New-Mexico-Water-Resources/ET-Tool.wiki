@@ -16,7 +16,7 @@ _Before walking through an example query, let's take a look at the interface for
 
 The ET Visualizer tool interface looks like this: 
 
-<img width="470" alt="Screen Shot 2023-05-30 at 3 34 46 PM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/8b8a6398-1409-4034-b991-c82462585c82">
+![Single-01](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/8e618afc-fb24-4eca-960e-dc06e2e08ff0)
 
 There are five sections of the ET Visualizer.
 
@@ -152,11 +152,11 @@ Video covering the 6 steps outlined above:
 
 4. Type in a year greater than the year entered for `Start`. Let's enter "2002"
 
-_Now that we've entered a date range for the query you can now sumbit the query_
-
 Video covering the 6 steps outlined above:
 
 `video link`
+
+_Now that we've entered a date range for the query you can now sumbit the query_
 
 #### Click `Submit` to run the query
 
