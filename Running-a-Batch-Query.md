@@ -74,7 +74,7 @@ _The batch has been added to the query_
 
 Video covering the 4 steps outlined above:
 
-https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/19ccd310-be6e-4686-a556-629dd2d8f4e7
+https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/2f8762ec-1674-43ec-a915-0533f271acaf
 
 #### Add the landsat directory
 
@@ -98,7 +98,7 @@ _The Landsat directory has been added to the query_
 
 Video covering the 7 steps outlined above:
 
-https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/e3ffd86d-3bb6-40fb-88f2-8cd0f7d03724
+https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/aa0e6d56-6c24-4432-983a-1d823e22e821
 
 #### Add the output directory
 
@@ -118,7 +118,7 @@ _All the files have been added to the batch query_
 
 Video covering the 6 steps outlined above:
 
-https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/366e70ab-6ac2-4377-992f-31013c4c1be7
+https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/b0077dc3-a9bf-49a7-b962-2f2e3814581b
 
 #### Add a date range to the query
 
@@ -134,6 +134,6 @@ Video covering the 4 steps outlined above:
 
 _Now that we've entered a date range for the query you can now sumbit the query_
 
-https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d37efe53-cc4e-4ae2-8fdc-3e8e8b5c4aec
+https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/1db65250-ea5f-4651-8185-eabb8873cc16
 
 #### Click `Submit` to run the query
