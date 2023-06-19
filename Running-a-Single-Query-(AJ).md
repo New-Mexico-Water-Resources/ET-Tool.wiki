@@ -40,7 +40,7 @@ There are five sections of the ET Visualizer.
 
 ***
 
-## Let’s walk through running a single procces for with an example water right
+## Let’s walk through running a single procces with an example water right
 
 ***
 We are going to use a sample `.geojson` file, `Rectangle`, located in the Water Rights Vizualizer Repository.
