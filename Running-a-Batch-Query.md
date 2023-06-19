@@ -58,7 +58,10 @@ _Now that have our batch files set up, let's run through a batch query_
 
 1. To start a batch query click `Batch`
 
-2. Navigate to your `Water-Rights-Visualizer` repository folder
+2. Navigate to your `Water-Rights-Visualizer-main` repository folder.
+> Click `Desktop`
+
+> Double-Click `Water-Rights-Visualizer-main`
 
 3. Click `geojson_sample_files`
 
