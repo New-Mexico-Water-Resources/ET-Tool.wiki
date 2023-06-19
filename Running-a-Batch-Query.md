@@ -2,13 +2,13 @@ This page will tell you how to run and interpret the output of a batch query
 
 # Running a batch query
 
-## Why use batch?
+## Why run a batch query?
 
-Many water rights contain multiple polygons. Batch is an option of the Water Rights Boundary category. Select batch when you want to run the ET tool to handle a multi-part water right. The batch process takes in a folder containing two or more GeoJSON files only.
+Many water rights contain multiple polygons. Batch provides data for multiple areas at once, over a range of selected years. Select batch when you want to run the ET tool to handle a multi-part water right. The batch process takes in a folder containing two or more `.geojson` files.
 
-_This is an example of a potential multi-part water right._
+_This is an example of a multi-part water right._
 
-<img width="452" alt="Batch-01" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/ad6c6629-2ae8-4928-8c6d-89f3882027f6">
+<img width="452" alt="Batch-01" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/ace152b7-416a-4eea-929d-daddee77e034">
 
 ***
 
