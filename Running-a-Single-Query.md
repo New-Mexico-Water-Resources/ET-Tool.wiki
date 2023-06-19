@@ -6,8 +6,6 @@ This page will tell you how to run a single query
 
 A `Single Query` is the simplest way to use the ET Visualizer. It provides data for a single area, over a range of selected years. The single query takes in a single `.geojson` file.
 
-# The ET visualizer interface
-
 The ET Visualizer tool interface looks like this: 
 
 <img width="470" alt="Screen Shot 2023-05-30 at 3 34 46 PM" src="https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/117863815/8b8a6398-1409-4034-b991-c82462585c82">
