@@ -94,7 +94,73 @@ _Now that have a file set up, let's run through a single query_
 
 _The batch has been added to the query_
 
-Video covering the 4 steps outlined above:
+Video covering the 5 steps outlined above:
+
+`video link`
+
+#### Add the landsat directory
+
+_the landsat directory is located in the Shared NMOSE Drive_
+
+1. To add the landsat directory, click `Search` next to the `Landsat Directory` search bar
+
+2. click on `This PC` to navigate to your drives
+
+3. Double-click on the drive named after your email with access to the `NMOSE Drive`
+
+4. Double-click `Shared Drives`
+
+5. Double-click `NMOSE Water Rights`
+
+6. Click `Landsat`
+
+7. Click `Select Folder`
+
+_The Landsat directory has been added to the query_
+
+Video covering the 7 steps outlined above:
+
+`video link`
+
+#### Add the output directory
+
+1. To add the output directory, click `Search` next to the `Output Directory` search bar
+
+2. Now to navigate to the `Output` folder we created on the desktop
+
+3. Click `Desktop`
+
+4. Double-click `ETVIS`
+
+5. Click `Output`
+
+6. Click `Select Folder`
+
+_All the files have been added to the batch query_
+
+Video covering the 6 steps outlined above:
+
+`video link`
+
+#### Add a date range to the query
+
+1. Double click the `Start` text box
+
+2. Type a year into the text box. Let's enter "2001"
+
+3. Next double-click the `End` text box
+
+4. Type in a year greater than the year entered for `Start`. Let's enter "2002"
+
+_Now that we've entered a date range for the query you can now sumbit the query_
+
+Video covering the 6 steps outlined above:
+
+`video link`
+
+#### Click `Submit` to run the query
+
+
 
 
 
