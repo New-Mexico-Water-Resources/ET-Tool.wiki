@@ -20,8 +20,10 @@ _This is an example of a multi-part water right._
 
 This example water right is made up of four files: `CircleN`, `CircleSE`, `CircleSW`, and `Rectangle`, located in the Water Rights Vizualizer Repository.
 
-We downloaded this folder when walking through the single process, if you have done these steps, you can move on to `Running a Batch Query`.
+We downloaded this folder when walking through the single process, if you have done these steps, you can move on to **Running a Batch Query**.
 
+<details>
+<summary>Downlading the Water-Rights-Visualizer Repository</summary>
 _First let's download these geojson files to our computer so we will be able to add them to the ET Visualizer query_
 
 1. Navigate to the `<> code` tab of the repository.
@@ -45,6 +47,7 @@ _First let's download these geojson files to our computer so we will be able to 
 2. Double-click `geojson_sample_files`
 
 _You should now see the four sample geojson files: `CircleN`, `CircleSE`, `CircleSW`, and `Rectangle`_
+</details>
 
 ***
 
@@ -127,9 +130,9 @@ https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109
 
 4. Type in a year greater than the year entered for `Start`. Let's enter "2002"
 
-_Now that we've entered a date range for the query you can now sumbit the query_
+Video covering the 4 steps outlined above:
 
-Video covering the 6 steps outlined above:
+_Now that we've entered a date range for the query you can now sumbit the query_
 
 https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/assets/109702024/d37efe53-cc4e-4ae2-8fdc-3e8e8b5c4aec
 
