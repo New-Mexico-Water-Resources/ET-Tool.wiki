@@ -1,4 +1,6 @@
-This page will tell you how to run and interpret the output of a batch query
+Reading [Running a Single Query](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/wiki/Running-a-Single-Query) first is recommended.
+
+This page will tell you how to run a batch query
 
 # Running a batch query
 
