@@ -1,1 +1,0 @@
-[Proceed to next step  - 4. Interpreting Single Query Output](https://github.com/New-Mexico-Water-Resources/Water-Rights-Visualizer/wiki/4.-Interpreting-Single-Query-Output)
