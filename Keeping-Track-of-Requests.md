@@ -11,9 +11,6 @@ _After submitting a job, you can view its progress in the Queue_
 <img width="423" alt="Screenshot 2025-01-19 at 1 19 11 AM" src="https://github.com/user-attachments/assets/b69d7d2e-49a8-4b19-9450-31dcdf1df799" />
 
 
-
-
-
 _You can also view any previously completed jobs in the Backlog_
 
 1. Click on `Backlog` to the right of `Queue`
