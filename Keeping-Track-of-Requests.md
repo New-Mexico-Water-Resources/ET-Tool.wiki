@@ -1,6 +1,7 @@
 ## Keeping track of requests 
 The `Queue` and `Backlog` allow you to monitor the progress of requests and search for completed ones. 
 
+/Users/ryanjoshi/Desktop/Screenshot 2025-01-19 at 1.10.42 AM.png
 
 <img width="898" alt="Screenshot 2024-11-18 at 9 16 47 AM" src="https://github.com/user-attachments/assets/07775dd9-c91d-421e-be8c-2920622d6bdd">
 
