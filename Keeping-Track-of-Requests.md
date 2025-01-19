@@ -8,7 +8,12 @@ The `Queue` and `Backlog` allow you to monitor the progress of requests and sear
 _After submitting a job, you can view its progress in the Queue_
 
 1. Click on `Queue` in the top right corner to view the progress of any unfinished request.
+<img width="423" alt="Screenshot 2025-01-19 at 1 19 11 AM" src="https://github.com/user-attachments/assets/b69d7d2e-49a8-4b19-9450-31dcdf1df799" />
+
 <img width="250" alt="Screenshot 2024-11-11 at 9 37 47 AM" src="https://github.com/user-attachments/assets/5505ceea-87dd-403a-bd1a-e07695f5763e">
+
+
+
 
 
 _You can also view any previously completed jobs in the Backlog_
