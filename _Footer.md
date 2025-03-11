@@ -1,1 +1,0 @@
-[Proceed to Running a Batch Query](https://github.com/New-Mexico-Water-Resources/ET-Tool/wiki/4.-Running-a-Batch-Query)
